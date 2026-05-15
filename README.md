@@ -1,2 +1,0 @@
-# Examples-Workshop
-Examples-Workshop
